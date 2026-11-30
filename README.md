@@ -30,14 +30,14 @@
 <!-- CONTRIBUTIONS:START -->
 | 公共上游仓库 | 我的贡献 | 已合并 PR | 最近 PR | 🌟 仓库 Stars |
 | --- | --- | ---: | --- | ---: |
-| [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) | 事件归组一致性、批量向量召回与连续合并解析 | 1 | [\#375](https://github.com/KKKKhazix/AIHOT/pull/375) | 11.5k |
+| [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) | 事件归组一致性、批量向量召回与连续合并解析 | 1 | [\#375](https://github.com/KKKKhazix/AIHOT/pull/375) | 11.6k |
 
 最近合并的公开 PR：
 
 - [KKKKhazix/AIHOT\#375 · 修复事件归组的状态一致性、批量召回和连续合并解析](https://github.com/KKKKhazix/AIHOT/pull/375)
 
 Stars 为仓库指标，非个人获得。
-数据日期（UTC）：2026-11-29。
+数据日期（UTC）：2026-11-30。
 <!-- CONTRIBUTIONS:END -->
 
 <a id="agent-in-practice"></a>
@@ -93,7 +93,7 @@ Stars 为仓库指标，非个人获得。
 | --- | ---: | --- |
 | [deepseek\-harness\-fixes](https://github.com/kernelvale/deepseek-harness-fixes) | 0 | TypeScript |
 | [feishu\-assistant](https://github.com/kernelvale/feishu-assistant) | 0 | Python |
-| [leetcode\-hot100](https://github.com/kernelvale/leetcode-hot100) | 57 | JavaScript |
+| [leetcode\-hot100](https://github.com/kernelvale/leetcode-hot100) | 58 | JavaScript |
 | [english\-reader](https://github.com/kernelvale/english-reader) | 0 | JavaScript |
 <!-- PROJECT-STARS:END -->
 
