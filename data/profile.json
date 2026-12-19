@@ -1,10 +1,10 @@
 {
   "username": "kernelvale",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "contributions": [
     {
       "repo": "KKKKhazix/AIHOT",
-      "stars": 12307,
+      "stars": 12332,
       "prs": [
         {
           "number": 375,
@@ -13,6 +13,18 @@
         }
       ],
       "note": "事件归组一致性、批量向量召回与连续合并解析"
+    },
+    {
+      "repo": "open-compass/opencompass",
+      "stars": 7705,
+      "prs": [
+        {
+          "number": 2728,
+          "title": "[Fix] 修复 Agent 首次推理启动失败及串行 Chat/Agent 的 JSONL 断点恢复",
+          "merged_at": "2026-12-18T07:05:18Z"
+        }
+      ],
+      "note": "[Fix] 修复 Agent 首次推理启动失败及串行 Chat/Agent 的 JSONL 断点恢复"
     }
   ],
   "featured": [

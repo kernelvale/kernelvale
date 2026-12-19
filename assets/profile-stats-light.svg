@@ -4,16 +4,16 @@
 <rect width="1200" height="150" rx="16" fill="#ffffff"/>
 <g font-family="system-ui, sans-serif" text-anchor="middle">
 <text x="150" y="40" font-size="16" fill="#52647a">外部贡献仓库数</text>
-<text x="150" y="91" font-size="36" font-weight="700" fill="#172b4d">1</text>
+<text x="150" y="91" font-size="36" font-weight="700" fill="#172b4d">2</text>
 <path d="M300 24v80" stroke="#dce3eb"/>
 <text x="450" y="40" font-size="16" fill="#52647a">已合并外部PR数</text>
-<text x="450" y="91" font-size="36" font-weight="700" fill="#172b4d">1</text>
+<text x="450" y="91" font-size="36" font-weight="700" fill="#172b4d">2</text>
 <path d="M600 24v80" stroke="#dce3eb"/>
 <text x="750" y="40" font-size="16" fill="#52647a">贡献仓库Stars合计</text>
-<text x="750" y="91" font-size="36" font-weight="700" fill="#172b4d">12.3k</text>
+<text x="750" y="91" font-size="36" font-weight="700" fill="#172b4d">20k</text>
 <path d="M900 24v80" stroke="#dce3eb"/>
 <text x="1050" y="40" font-size="16" fill="#52647a">精选项目Stars合计</text>
 <text x="1050" y="91" font-size="36" font-weight="700" fill="#172b4d">59</text>
-<text x="600" y="133" font-size="13" fill="#52647a">Stars 为仓库指标，非个人获得 · 数据日期：2026-12-18 UTC</text>
+<text x="600" y="133" font-size="13" fill="#52647a">Stars 为仓库指标，非个人获得 · 数据日期：2026-12-19 UTC</text>
 </g>
 </svg>
